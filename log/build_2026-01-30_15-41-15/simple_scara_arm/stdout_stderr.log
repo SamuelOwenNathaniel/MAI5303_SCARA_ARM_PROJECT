@@ -1,0 +1,13 @@
+running develop
+running egg_info
+writing simple_scara_arm.egg-info/PKG-INFO
+writing dependency_links to simple_scara_arm.egg-info/dependency_links.txt
+writing requirements to simple_scara_arm.egg-info/requires.txt
+writing top-level names to simple_scara_arm.egg-info/top_level.txt
+reading manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+writing manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple-scara-arm.egg-link (link to .)
+
+Installed /root/ros2_ws/build/simple_scara_arm
+running symlink_data

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="Robotic_Arm_Assembled_V2_3">
+
+  <!-- ================= ROOT LINK FIX ================= -->
+  <link name="world"/>
+
+  <!-- ================= BASE ================= -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="1.0"/>
+      <inertia ixx="0.01" iyy="0.01" izz="0.01"
+               ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+
+    <visual>
+      <geometry>
+        <mesh filename="package://my_urdf_robot/urdf/meshes/Robotic_Arm_v2_Base_2025_03_05_Base_Bottom-v1.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+
+    <collision>
+      <geometry>
+        <mesh filename="package://my_urdf_robot/urdf/meshes/Robotic_Arm_v2_Base_2025_03_05_Base_Bottom-v1.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="world_joint" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+  </joint>
+
+  <!-- ================= TOP ================= -->
+  <link name="top_link">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="0.5"/>
+      <inertia ixx="0.005" iyy="0.005" izz="0.005"
+               ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+
+    <visual>
+      <geometry>
+        <mesh filename="package://my_urdf_robot/urdf/meshes/Robotic_Arm_v2_Base_Top_5_12_2024-v2.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+
+    <collision>
+      <geometry>
+        <mesh filename="package://my_urdf_robot/urdf/meshes/Robotic_Arm_v2_Base_Top_5_12_2024-v2.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="base_to_head" type="continuous">
+    <parent link="base_link"/>
+    <child link="top_link"/>
+    <origin xyz="0 0 0.15"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <!-- ================= ros2_control ================= -->
+  <ros2_control name="GazeboSimSystem" type="system">
+    <hardware>
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+
+    <joint name="base_to_head">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+  </ros2_control>
+
+  <!-- ================= Gazebo plugins ================= -->
+  <gazebo>
+    <plugin filename="gz_ros2_control-system"
+            name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>__CONTROLLERS_YAML__</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>

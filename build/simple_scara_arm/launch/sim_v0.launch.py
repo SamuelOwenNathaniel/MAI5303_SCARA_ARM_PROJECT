@@ -1,0 +1,1 @@
+/root/ros2_ws/src/simple_scara_arm/launch/sim_v0.launch.py

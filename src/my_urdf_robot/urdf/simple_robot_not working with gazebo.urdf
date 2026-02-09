@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<robot name="simple_bot">
+
+  <!-- ===== MATERIAL DEFINITIONS ===== -->
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0"/>
+  </material>
+
+  <material name="red">
+    <color rgba="0.8 0.0 0.0 1.0"/>
+  </material>
+
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0"/>
+  </material>
+
+
+  <!-- ===== BASE LINK ===== -->
+  <link name="base_link">
+
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.2"/>
+      </geometry>
+      <material name="blue"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <box size="0.4 0.4 0.2"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="2.0"/>
+      <inertia
+        ixx="0.02"
+        ixy="0.0"
+        ixz="0.0"
+        iyy="0.02"
+        iyz="0.0"
+        izz="0.02"/>
+    </inertial>
+
+  </link>
+
+
+  <!-- ===== HEAD LINK ===== -->
+  <link name="head_link">
+
+    <visual>
+      <geometry>
+        <sphere radius="0.15"/>
+      </geometry>
+      <material name="red"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <sphere radius="0.15"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="0.5"/>
+      <inertia
+        ixx="0.005"
+        ixy="0.0"
+        ixz="0.0"
+        iyy="0.005"
+        iyz="0.0"
+        izz="0.005"/>
+    </inertial>
+
+  </link>
+
+
+  <!-- ===== CUSTOM LINK ===== -->
+  <link name="my_custom_link">
+
+    <visual>
+      <geometry>
+        <cylinder length="0.25" radius="0.15"/>
+      </geometry>
+      <material name="white"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <cylinder length="0.25" radius="0.15"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="0.8"/>
+      <inertia
+        ixx="0.008"
+        ixy="0.0"
+        ixz="0.0"
+        iyy="0.008"
+        iyz="0.0"
+        izz="0.008"/>
+    </inertial>
+
+  </link>
+
+
+  <!-- ===== JOINTS ===== -->
+  <joint name="base_to_head" type="revolute">
+  <parent link="base_link"/>
+  <child link="head_link"/>
+  <origin xyz="0 0 0.25"/>
+  <axis xyz="0 0 1"/>
+  <limit lower="-3.14" upper="3.14" effort="5.0" velocity="2.0"/>
+</joint>
+
+
+  <joint name="head_to_custom" type="continuous">
+    <parent link="head_link"/>
+    <child link="my_custom_link"/>
+    <origin xyz="0 0 0.25"/>
+  </joint>
+
+
+  <!-- ===== GAZEBO REQUIRED PLUGIN ===== -->
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system"
+            name="gz::sim::systems::JointStatePublisher"/>
+  </gazebo>
+
+
+
+  <ros2_control name="GazeboSimSystem" type="system">
+  <hardware>
+    <plugin>gz_ros2_control/GazeboSimSystem</plugin> 
+  </hardware>
+  <joint name="base_to_head">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+</ros2_control>
+
+
+    <gazebo>
+  <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>$(find my_urdf_robot)/config/controllers.yaml</parameters>
+  </plugin>
+</gazebo>
+
+
+
+</robot>

@@ -1,0 +1,15 @@
+[17.115s] Invoking command in '/root/ros2_ws/build/simple_scara_arm': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/simple_scara_arm/build --no-deps symlink_data
+[19.458s] running develop
+[20.559s] running egg_info
+[20.604s] writing simple_scara_arm.egg-info/PKG-INFO
+[20.615s] writing dependency_links to simple_scara_arm.egg-info/dependency_links.txt
+[20.629s] writing requirements to simple_scara_arm.egg-info/requires.txt
+[20.635s] writing top-level names to simple_scara_arm.egg-info/top_level.txt
+[20.848s] reading manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[21.023s] writing manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[21.105s] running build_ext
+[21.107s] Creating /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple-scara-arm.egg-link (link to .)
+[21.142s] 
+[21.143s] Installed /root/ros2_ws/build/simple_scara_arm
+[21.146s] running symlink_data
+[21.711s] Invoked command in '/root/ros2_ws/build/simple_scara_arm' returned '0': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/simple_scara_arm/build --no-deps symlink_data

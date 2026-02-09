@@ -1,0 +1,15 @@
+[15.505s] Invoking command in '/root/ros2_ws/build/launch_testing': PYTHONPATH=/root/ros2_ws/build/launch_testing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/launch_testing/build --no-deps symlink_data
+[18.580s] running develop
+[19.820s] running egg_info
+[19.858s] writing launch_testing.egg-info/PKG-INFO
+[19.867s] writing dependency_links to launch_testing.egg-info/dependency_links.txt
+[19.881s] writing requirements to launch_testing.egg-info/requires.txt
+[19.887s] writing top-level names to launch_testing.egg-info/top_level.txt
+[20.107s] reading manifest file 'launch_testing.egg-info/SOURCES.txt'
+[20.276s] writing manifest file 'launch_testing.egg-info/SOURCES.txt'
+[20.380s] running build_ext
+[20.385s] Creating /root/ros2_ws/install/launch_testing/lib/python3.12/site-packages/launch-testing.egg-link (link to .)
+[20.448s] 
+[20.452s] Installed /root/ros2_ws/build/launch_testing
+[20.458s] running symlink_data
+[20.831s] Invoked command in '/root/ros2_ws/build/launch_testing' returned '0': PYTHONPATH=/root/ros2_ws/build/launch_testing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/launch_testing/build --no-deps symlink_data

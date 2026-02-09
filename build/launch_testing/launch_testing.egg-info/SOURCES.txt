@@ -1,0 +1,12 @@
+package.xml
+setup.cfg
+setup.py
+launch/turtlesim_launch.py
+launch_testing/__init__.py
+launch_testing.egg-info/PKG-INFO
+launch_testing.egg-info/SOURCES.txt
+launch_testing.egg-info/dependency_links.txt
+launch_testing.egg-info/requires.txt
+launch_testing.egg-info/top_level.txt
+launch_testing.egg-info/zip-safe
+resource/launch_testing

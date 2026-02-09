@@ -1,0 +1,16 @@
+[14.894s] Invoking command in '/root/ros2_ws/build/simple_scara_arm': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/simple_scara_arm/build --no-deps symlink_data
+[17.885s] running develop
+[18.814s] running egg_info
+[18.847s] writing simple_scara_arm.egg-info/PKG-INFO
+[18.854s] writing dependency_links to simple_scara_arm.egg-info/dependency_links.txt
+[18.864s] writing requirements to simple_scara_arm.egg-info/requires.txt
+[18.868s] writing top-level names to simple_scara_arm.egg-info/top_level.txt
+[19.083s] reading manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[19.259s] writing manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[19.336s] running build_ext
+[19.340s] Creating /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple-scara-arm.egg-link (link to .)
+[19.376s] 
+[19.377s] Installed /root/ros2_ws/build/simple_scara_arm
+[19.382s] running symlink_data
+[19.578s] symbolically linking /root/ros2_ws/build/simple_scara_arm/urdf/myrobot2_bk.urdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+[19.638s] interrupted

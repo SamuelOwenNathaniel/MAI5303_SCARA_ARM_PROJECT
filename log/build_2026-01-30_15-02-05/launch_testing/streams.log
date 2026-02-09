@@ -1,0 +1,24 @@
+[6.345s] Invoking command in '/root/ros2_ws/build/launch_testing': PYTHONPATH=/root/ros2_ws/build/launch_testing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/launch_testing/build --no-deps symlink_data
+[8.836s] running develop
+[9.301s] running egg_info
+[9.305s] creating launch_testing.egg-info
+[9.334s] writing launch_testing.egg-info/PKG-INFO
+[9.359s] writing dependency_links to launch_testing.egg-info/dependency_links.txt
+[9.375s] writing requirements to launch_testing.egg-info/requires.txt
+[9.382s] writing top-level names to launch_testing.egg-info/top_level.txt
+[9.391s] writing manifest file 'launch_testing.egg-info/SOURCES.txt'
+[9.595s] reading manifest file 'launch_testing.egg-info/SOURCES.txt'
+[9.726s] writing manifest file 'launch_testing.egg-info/SOURCES.txt'
+[9.819s] running build_ext
+[9.825s] Creating /root/ros2_ws/install/launch_testing/lib/python3.12/site-packages/launch-testing.egg-link (link to .)
+[9.870s] 
+[9.872s] Installed /root/ros2_ws/build/launch_testing
+[9.877s] running symlink_data
+[9.886s] creating /root/ros2_ws/install/launch_testing/share/ament_index
+[9.891s] creating /root/ros2_ws/install/launch_testing/share/ament_index/resource_index
+[9.896s] creating /root/ros2_ws/install/launch_testing/share/ament_index/resource_index/packages
+[9.926s] symbolically linking /root/ros2_ws/build/launch_testing/resource/launch_testing -> /root/ros2_ws/install/launch_testing/share/ament_index/resource_index/packages
+[9.960s] symbolically linking /root/ros2_ws/build/launch_testing/package.xml -> /root/ros2_ws/install/launch_testing/share/launch_testing
+[9.972s] creating /root/ros2_ws/install/launch_testing/share/launch_testing/launch
+[9.998s] symbolically linking /root/ros2_ws/build/launch_testing/launch/turtlesim_launch.py -> /root/ros2_ws/install/launch_testing/share/launch_testing/launch
+[10.036s] Invoked command in '/root/ros2_ws/build/launch_testing' returned '0': PYTHONPATH=/root/ros2_ws/build/launch_testing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/launch_testing/build --no-deps symlink_data

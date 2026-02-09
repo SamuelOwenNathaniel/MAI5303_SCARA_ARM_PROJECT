@@ -1,0 +1,310 @@
+[0.000000] (-) TimerEvent: {}
+[0.000272] (launch_testing) JobQueued: {'identifier': 'launch_testing', 'dependencies': OrderedDict()}
+[0.000425] (my_robot_controller) JobQueued: {'identifier': 'my_robot_controller', 'dependencies': OrderedDict()}
+[0.000558] (my_urdf_robot) JobQueued: {'identifier': 'my_urdf_robot', 'dependencies': OrderedDict()}
+[0.000865] (simple_scara_arm) JobQueued: {'identifier': 'simple_scara_arm', 'dependencies': OrderedDict()}
+[0.001390] (launch_testing) JobStarted: {'identifier': 'launch_testing'}
+[0.099154] (-) TimerEvent: {}
+[0.191270] (my_robot_controller) JobStarted: {'identifier': 'my_robot_controller'}
+[0.199265] (-) TimerEvent: {}
+[0.299780] (-) TimerEvent: {}
+[0.314235] (my_urdf_robot) JobStarted: {'identifier': 'my_urdf_robot'}
+[0.399868] (-) TimerEvent: {}
+[0.434626] (simple_scara_arm) JobStarted: {'identifier': 'simple_scara_arm'}
+[0.499985] (-) TimerEvent: {}
+[0.600454] (-) TimerEvent: {}
+[0.700864] (-) TimerEvent: {}
+[0.801352] (-) TimerEvent: {}
+[0.901714] (-) TimerEvent: {}
+[1.002180] (-) TimerEvent: {}
+[1.102706] (-) TimerEvent: {}
+[1.203566] (-) TimerEvent: {}
+[1.304212] (-) TimerEvent: {}
+[1.406347] (-) TimerEvent: {}
+[1.506811] (-) TimerEvent: {}
+[1.607239] (-) TimerEvent: {}
+[1.707658] (-) TimerEvent: {}
+[1.811787] (-) TimerEvent: {}
+[1.914150] (-) TimerEvent: {}
+[2.014782] (-) TimerEvent: {}
+[2.115162] (-) TimerEvent: {}
+[2.216390] (-) TimerEvent: {}
+[2.317547] (-) TimerEvent: {}
+[2.418134] (-) TimerEvent: {}
+[2.519020] (-) TimerEvent: {}
+[2.621711] (-) TimerEvent: {}
+[2.724235] (-) TimerEvent: {}
+[2.825104] (-) TimerEvent: {}
+[2.926073] (-) TimerEvent: {}
+[3.030963] (-) TimerEvent: {}
+[3.134246] (-) TimerEvent: {}
+[3.234754] (-) TimerEvent: {}
+[3.335500] (-) TimerEvent: {}
+[3.435899] (-) TimerEvent: {}
+[3.536391] (-) TimerEvent: {}
+[3.636959] (-) TimerEvent: {}
+[3.737506] (-) TimerEvent: {}
+[3.838053] (-) TimerEvent: {}
+[3.938650] (-) TimerEvent: {}
+[4.039125] (-) TimerEvent: {}
+[4.139559] (-) TimerEvent: {}
+[4.239948] (-) TimerEvent: {}
+[4.340747] (-) TimerEvent: {}
+[4.441188] (-) TimerEvent: {}
+[4.542066] (-) TimerEvent: {}
+[4.642565] (-) TimerEvent: {}
+[4.743240] (-) TimerEvent: {}
+[4.844070] (-) TimerEvent: {}
+[4.944750] (-) TimerEvent: {}
+[5.045340] (-) TimerEvent: {}
+[5.146105] (-) TimerEvent: {}
+[5.246701] (-) TimerEvent: {}
+[5.347438] (-) TimerEvent: {}
+[5.448236] (-) TimerEvent: {}
+[5.549030] (-) TimerEvent: {}
+[5.649740] (-) TimerEvent: {}
+[5.750364] (-) TimerEvent: {}
+[5.851064] (-) TimerEvent: {}
+[5.951743] (-) TimerEvent: {}
+[6.052289] (-) TimerEvent: {}
+[6.152957] (-) TimerEvent: {}
+[6.253592] (-) TimerEvent: {}
+[6.354199] (-) TimerEvent: {}
+[6.454893] (-) TimerEvent: {}
+[6.555769] (-) TimerEvent: {}
+[6.657171] (-) TimerEvent: {}
+[6.757817] (-) TimerEvent: {}
+[6.858539] (-) TimerEvent: {}
+[6.959136] (-) TimerEvent: {}
+[7.059953] (-) TimerEvent: {}
+[7.160837] (-) TimerEvent: {}
+[7.262494] (-) TimerEvent: {}
+[7.363321] (-) TimerEvent: {}
+[7.463819] (-) TimerEvent: {}
+[7.566395] (-) TimerEvent: {}
+[7.666898] (-) TimerEvent: {}
+[7.768990] (-) TimerEvent: {}
+[7.869810] (-) TimerEvent: {}
+[7.970872] (-) TimerEvent: {}
+[8.071732] (-) TimerEvent: {}
+[8.172706] (-) TimerEvent: {}
+[8.273269] (-) TimerEvent: {}
+[8.374114] (-) TimerEvent: {}
+[8.474819] (-) TimerEvent: {}
+[8.575520] (-) TimerEvent: {}
+[8.676510] (-) TimerEvent: {}
+[8.777140] (-) TimerEvent: {}
+[8.881008] (-) TimerEvent: {}
+[8.981829] (-) TimerEvent: {}
+[9.082548] (-) TimerEvent: {}
+[9.183245] (-) TimerEvent: {}
+[9.283789] (-) TimerEvent: {}
+[9.384422] (-) TimerEvent: {}
+[9.485153] (-) TimerEvent: {}
+[9.585810] (-) TimerEvent: {}
+[9.686507] (-) TimerEvent: {}
+[9.787110] (-) TimerEvent: {}
+[9.887827] (-) TimerEvent: {}
+[9.988548] (-) TimerEvent: {}
+[10.089107] (-) TimerEvent: {}
+[10.189853] (-) TimerEvent: {}
+[10.290417] (-) TimerEvent: {}
+[10.391129] (-) TimerEvent: {}
+[10.492145] (-) TimerEvent: {}
+[10.593795] (-) TimerEvent: {}
+[10.694459] (-) TimerEvent: {}
+[10.794948] (-) TimerEvent: {}
+[10.895529] (-) TimerEvent: {}
+[10.996205] (-) TimerEvent: {}
+[11.096868] (-) TimerEvent: {}
+[11.197610] (-) TimerEvent: {}
+[11.298336] (-) TimerEvent: {}
+[11.398899] (-) TimerEvent: {}
+[11.499464] (-) TimerEvent: {}
+[11.600245] (-) TimerEvent: {}
+[11.700922] (-) TimerEvent: {}
+[11.801338] (-) TimerEvent: {}
+[11.902035] (-) TimerEvent: {}
+[12.002597] (-) TimerEvent: {}
+[12.103324] (-) TimerEvent: {}
+[12.204061] (-) TimerEvent: {}
+[12.304715] (-) TimerEvent: {}
+[12.405405] (-) TimerEvent: {}
+[12.506157] (-) TimerEvent: {}
+[12.607137] (-) TimerEvent: {}
+[12.708035] (-) TimerEvent: {}
+[12.808533] (-) TimerEvent: {}
+[12.909223] (-) TimerEvent: {}
+[13.010977] (-) TimerEvent: {}
+[13.111690] (-) TimerEvent: {}
+[13.212228] (-) TimerEvent: {}
+[13.313191] (-) TimerEvent: {}
+[13.413705] (-) TimerEvent: {}
+[13.514219] (-) TimerEvent: {}
+[13.615001] (-) TimerEvent: {}
+[13.715659] (-) TimerEvent: {}
+[13.816368] (-) TimerEvent: {}
+[13.916945] (-) TimerEvent: {}
+[14.017801] (-) TimerEvent: {}
+[14.118290] (-) TimerEvent: {}
+[14.218857] (-) TimerEvent: {}
+[14.319423] (-) TimerEvent: {}
+[14.420032] (-) TimerEvent: {}
+[14.520555] (-) TimerEvent: {}
+[14.621201] (-) TimerEvent: {}
+[14.721827] (-) TimerEvent: {}
+[14.822454] (-) TimerEvent: {}
+[14.923452] (-) TimerEvent: {}
+[15.024055] (-) TimerEvent: {}
+[15.124914] (-) TimerEvent: {}
+[15.225486] (-) TimerEvent: {}
+[15.326100] (-) TimerEvent: {}
+[15.426709] (-) TimerEvent: {}
+[15.527287] (-) TimerEvent: {}
+[15.627858] (-) TimerEvent: {}
+[15.728481] (-) TimerEvent: {}
+[15.829318] (-) TimerEvent: {}
+[15.930078] (-) TimerEvent: {}
+[16.030647] (-) TimerEvent: {}
+[16.131226] (-) TimerEvent: {}
+[16.231818] (-) TimerEvent: {}
+[16.333218] (-) TimerEvent: {}
+[16.433896] (-) TimerEvent: {}
+[16.534503] (-) TimerEvent: {}
+[16.635110] (-) TimerEvent: {}
+[16.735674] (-) TimerEvent: {}
+[16.829792] (my_urdf_robot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros2_ws/build/my_urdf_robot/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros2_ws/build/my_urdf_robot', 'env': {'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'de6f104addc2', 'GIT_ASKPASS': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws', 'TERM_PROGRAM_VERSION': '1.108.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-e0f69ffd-ad96-4acc-8caf-873b67405bdf.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/root/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-118c38c0-4855-4a0f-8845-47670a4d7419.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/root/.gnupg/S.gpg-agent"]', 'DISPLAY': 'host.docker.internal:0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-6924579143.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/root/ros2_ws/install/simple_scara_arm:/root/ros2_ws/install/my_urdf_robot:/root/ros2_ws/install/my_robot_controller:/root/ros2_ws/install/launch_testing:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/root/ros2_ws/build/my_urdf_robot', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/my_urdf_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:/root/ros2_ws/build/simple_scara_arm:/root/ros2_ws/build/my_urdf_robot:/root/ros2_ws/build/my_robot_controller:/root/ros2_ws/build/launch_testing:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[16.856323] (-) TimerEvent: {}
+[16.956992] (-) TimerEvent: {}
+[17.054705] (launch_testing) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros2_ws/build/launch_testing/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros2_ws/build/launch_testing', 'env': {'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'de6f104addc2', 'GIT_ASKPASS': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws', 'TERM_PROGRAM_VERSION': '1.108.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-e0f69ffd-ad96-4acc-8caf-873b67405bdf.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/root/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-118c38c0-4855-4a0f-8845-47670a4d7419.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/root/.gnupg/S.gpg-agent"]', 'DISPLAY': 'host.docker.internal:0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-6924579143.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/root/ros2_ws/install/simple_scara_arm:/root/ros2_ws/install/my_urdf_robot:/root/ros2_ws/install/my_robot_controller:/root/ros2_ws/install/launch_testing:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/root/ros2_ws/build/launch_testing', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/launch_testing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:/root/ros2_ws/build/simple_scara_arm:/root/ros2_ws/build/my_urdf_robot:/root/ros2_ws/build/my_robot_controller:/root/ros2_ws/build/launch_testing:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[17.075050] (-) TimerEvent: {}
+[17.159283] (my_robot_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros2_ws/build/my_robot_controller/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros2_ws/build/my_robot_controller', 'env': {'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'de6f104addc2', 'GIT_ASKPASS': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws', 'TERM_PROGRAM_VERSION': '1.108.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-e0f69ffd-ad96-4acc-8caf-873b67405bdf.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/root/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-118c38c0-4855-4a0f-8845-47670a4d7419.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/root/.gnupg/S.gpg-agent"]', 'DISPLAY': 'host.docker.internal:0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-6924579143.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/root/ros2_ws/install/simple_scara_arm:/root/ros2_ws/install/my_urdf_robot:/root/ros2_ws/install/my_robot_controller:/root/ros2_ws/install/launch_testing:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/root/ros2_ws/build/my_robot_controller', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:/root/ros2_ws/build/simple_scara_arm:/root/ros2_ws/build/my_urdf_robot:/root/ros2_ws/build/my_robot_controller:/root/ros2_ws/build/launch_testing:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[17.178550] (-) TimerEvent: {}
+[17.279210] (-) TimerEvent: {}
+[17.379807] (-) TimerEvent: {}
+[17.480421] (-) TimerEvent: {}
+[17.530026] (simple_scara_arm) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros2_ws/build/simple_scara_arm/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros2_ws/build/simple_scara_arm', 'env': {'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'de6f104addc2', 'GIT_ASKPASS': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws', 'TERM_PROGRAM_VERSION': '1.108.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-e0f69ffd-ad96-4acc-8caf-873b67405bdf.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/root/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-118c38c0-4855-4a0f-8845-47670a4d7419.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/root/.gnupg/S.gpg-agent"]', 'DISPLAY': 'host.docker.internal:0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-6924579143.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/root/ros2_ws/install/simple_scara_arm:/root/ros2_ws/install/my_urdf_robot:/root/ros2_ws/install/my_robot_controller:/root/ros2_ws/install/launch_testing:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/root/ros2_ws/build/simple_scara_arm', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:/root/ros2_ws/build/simple_scara_arm:/root/ros2_ws/build/my_urdf_robot:/root/ros2_ws/build/my_robot_controller:/root/ros2_ws/build/launch_testing:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:/root/ros2_ws/install/launch_testing/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[17.580608] (-) TimerEvent: {}
+[17.681354] (-) TimerEvent: {}
+[17.781946] (-) TimerEvent: {}
+[17.882665] (-) TimerEvent: {}
+[17.983342] (-) TimerEvent: {}
+[18.084117] (-) TimerEvent: {}
+[18.184788] (-) TimerEvent: {}
+[18.285355] (-) TimerEvent: {}
+[18.386080] (-) TimerEvent: {}
+[18.486889] (-) TimerEvent: {}
+[18.587367] (-) TimerEvent: {}
+[18.687929] (-) TimerEvent: {}
+[18.789148] (-) TimerEvent: {}
+[18.889944] (-) TimerEvent: {}
+[18.990561] (-) TimerEvent: {}
+[19.091249] (-) TimerEvent: {}
+[19.192170] (-) TimerEvent: {}
+[19.292819] (-) TimerEvent: {}
+[19.393409] (-) TimerEvent: {}
+[19.486563] (my_urdf_robot) StdoutLine: {'line': b'running develop\n'}
+[19.493497] (-) TimerEvent: {}
+[19.509896] (launch_testing) StdoutLine: {'line': b'running develop\n'}
+[19.593597] (-) TimerEvent: {}
+[19.677648] (my_robot_controller) StdoutLine: {'line': b'running develop\n'}
+[19.693690] (-) TimerEvent: {}
+[19.794324] (-) TimerEvent: {}
+[19.891550] (simple_scara_arm) StdoutLine: {'line': b'running develop\n'}
+[19.894396] (-) TimerEvent: {}
+[19.995061] (-) TimerEvent: {}
+[20.095572] (-) TimerEvent: {}
+[20.196432] (-) TimerEvent: {}
+[20.296952] (-) TimerEvent: {}
+[20.379891] (my_urdf_robot) StdoutLine: {'line': b'running egg_info\n'}
+[20.384739] (launch_testing) StdoutLine: {'line': b'running egg_info\n'}
+[20.397056] (-) TimerEvent: {}
+[20.416629] (launch_testing) StdoutLine: {'line': b'writing launch_testing.egg-info/PKG-INFO\n'}
+[20.419832] (my_urdf_robot) StdoutLine: {'line': b'writing my_urdf_robot.egg-info/PKG-INFO\n'}
+[20.423992] (launch_testing) StdoutLine: {'line': b'writing dependency_links to launch_testing.egg-info/dependency_links.txt\n'}
+[20.427184] (my_urdf_robot) StdoutLine: {'line': b'writing dependency_links to my_urdf_robot.egg-info/dependency_links.txt\n'}
+[20.434302] (launch_testing) StdoutLine: {'line': b'writing requirements to launch_testing.egg-info/requires.txt\n'}
+[20.436460] (my_urdf_robot) StdoutLine: {'line': b'writing requirements to my_urdf_robot.egg-info/requires.txt\n'}
+[20.440116] (launch_testing) StdoutLine: {'line': b'writing top-level names to launch_testing.egg-info/top_level.txt\n'}
+[20.442487] (my_urdf_robot) StdoutLine: {'line': b'writing top-level names to my_urdf_robot.egg-info/top_level.txt\n'}
+[20.497151] (-) TimerEvent: {}
+[20.556988] (my_robot_controller) StdoutLine: {'line': b'running egg_info\n'}
+[20.597255] (-) TimerEvent: {}
+[20.601813] (my_robot_controller) StdoutLine: {'line': b'writing my_robot_controller.egg-info/PKG-INFO\n'}
+[20.606823] (launch_testing) StdoutLine: {'line': b"reading manifest file 'launch_testing.egg-info/SOURCES.txt'\n"}
+[20.612001] (my_robot_controller) StdoutLine: {'line': b'writing dependency_links to my_robot_controller.egg-info/dependency_links.txt\n'}
+[20.625640] (my_robot_controller) StdoutLine: {'line': b'writing requirements to my_robot_controller.egg-info/requires.txt\n'}
+[20.632524] (my_robot_controller) StdoutLine: {'line': b'writing top-level names to my_robot_controller.egg-info/top_level.txt\n'}
+[20.697354] (-) TimerEvent: {}
+[20.734470] (launch_testing) StdoutLine: {'line': b"writing manifest file 'launch_testing.egg-info/SOURCES.txt'\n"}
+[20.785912] (my_robot_controller) StdoutLine: {'line': b"reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'\n"}
+[20.797443] (-) TimerEvent: {}
+[20.834978] (launch_testing) StdoutLine: {'line': b'running build_ext\n'}
+[20.837110] (launch_testing) StdoutLine: {'line': b'Creating /root/ros2_ws/install/launch_testing/lib/python3.12/site-packages/launch-testing.egg-link (link to .)\n'}
+[20.889350] (launch_testing) StdoutLine: {'line': b'\n'}
+[20.891362] (launch_testing) StdoutLine: {'line': b'Installed /root/ros2_ws/build/launch_testing\n'}
+[20.897560] (-) TimerEvent: {}
+[20.900771] (launch_testing) StdoutLine: {'line': b'running symlink_data\n'}
+[20.919932] (my_robot_controller) StdoutLine: {'line': b"writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'\n"}
+[20.990716] (simple_scara_arm) StdoutLine: {'line': b'running egg_info\n'}
+[20.997646] (-) TimerEvent: {}
+[21.026567] (my_robot_controller) StdoutLine: {'line': b'running build_ext\n'}
+[21.028374] (my_robot_controller) StdoutLine: {'line': b'Creating /root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages/my-robot-controller.egg-link (link to .)\n'}
+[21.036600] (simple_scara_arm) StdoutLine: {'line': b'writing simple_scara_arm.egg-info/PKG-INFO\n'}
+[21.048312] (simple_scara_arm) StdoutLine: {'line': b'writing dependency_links to simple_scara_arm.egg-info/dependency_links.txt\n'}
+[21.060785] (simple_scara_arm) StdoutLine: {'line': b'writing requirements to simple_scara_arm.egg-info/requires.txt\n'}
+[21.067916] (simple_scara_arm) StdoutLine: {'line': b'writing top-level names to simple_scara_arm.egg-info/top_level.txt\n'}
+[21.083397] (my_robot_controller) StdoutLine: {'line': b'\n'}
+[21.085260] (my_robot_controller) StdoutLine: {'line': b'Installed /root/ros2_ws/build/my_robot_controller\n'}
+[21.090975] (my_robot_controller) StdoutLine: {'line': b'running symlink_data\n'}
+[21.093664] (launch_testing) CommandEnded: {'returncode': 0}
+[21.097730] (-) TimerEvent: {}
+[21.138536] (my_urdf_robot) StdoutLine: {'line': b"reading manifest file 'my_urdf_robot.egg-info/SOURCES.txt'\n"}
+[21.197880] (-) TimerEvent: {}
+[21.281251] (simple_scara_arm) StdoutLine: {'line': b"reading manifest file 'simple_scara_arm.egg-info/SOURCES.txt'\n"}
+[21.297977] (-) TimerEvent: {}
+[21.398619] (-) TimerEvent: {}
+[21.457389] (simple_scara_arm) StdoutLine: {'line': b"writing manifest file 'simple_scara_arm.egg-info/SOURCES.txt'\n"}
+[21.498715] (-) TimerEvent: {}
+[21.539202] (simple_scara_arm) StdoutLine: {'line': b'running build_ext\n'}
+[21.540332] (simple_scara_arm) StdoutLine: {'line': b'Creating /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple-scara-arm.egg-link (link to .)\n'}
+[21.575765] (simple_scara_arm) StdoutLine: {'line': b'\n'}
+[21.577039] (simple_scara_arm) StdoutLine: {'line': b'Installed /root/ros2_ws/build/simple_scara_arm\n'}
+[21.580464] (simple_scara_arm) StdoutLine: {'line': b'running symlink_data\n'}
+[21.598823] (-) TimerEvent: {}
+[21.650682] (my_urdf_robot) StdoutLine: {'line': b"writing manifest file 'my_urdf_robot.egg-info/SOURCES.txt'\n"}
+[21.684780] (launch_testing) JobEnded: {'identifier': 'launch_testing', 'rc': 0}
+[21.699785] (-) TimerEvent: {}
+[21.700543] (my_robot_controller) CommandEnded: {'returncode': 0}
+[21.748381] (my_urdf_robot) StdoutLine: {'line': b'running build_ext\n'}
+[21.750774] (my_urdf_robot) StdoutLine: {'line': b'Creating /root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages/my-urdf-robot.egg-link (link to .)\n'}
+[21.790367] (my_urdf_robot) StdoutLine: {'line': b'\n'}
+[21.791998] (my_urdf_robot) StdoutLine: {'line': b'Installed /root/ros2_ws/build/my_urdf_robot\n'}
+[21.795612] (my_urdf_robot) StdoutLine: {'line': b'running symlink_data\n'}
+[21.799903] (-) TimerEvent: {}
+[21.900758] (-) TimerEvent: {}
+[22.004542] (-) TimerEvent: {}
+[22.105291] (-) TimerEvent: {}
+[22.132972] (my_robot_controller) JobEnded: {'identifier': 'my_robot_controller', 'rc': 0}
+[22.143288] (simple_scara_arm) CommandEnded: {'returncode': 0}
+[22.205361] (-) TimerEvent: {}
+[22.305928] (-) TimerEvent: {}
+[22.406581] (-) TimerEvent: {}
+[22.507553] (-) TimerEvent: {}
+[22.608246] (-) TimerEvent: {}
+[22.627717] (simple_scara_arm) JobEnded: {'identifier': 'simple_scara_arm', 'rc': 0}
+[22.708402] (-) TimerEvent: {}
+[22.809327] (-) TimerEvent: {}
+[22.909723] (-) TimerEvent: {}
+[23.010226] (-) TimerEvent: {}
+[23.110715] (-) TimerEvent: {}
+[23.118916] (my_urdf_robot) CommandEnded: {'returncode': 0}
+[23.210910] (-) TimerEvent: {}
+[23.311466] (-) TimerEvent: {}
+[23.412252] (-) TimerEvent: {}
+[23.512759] (-) TimerEvent: {}
+[23.613590] (-) TimerEvent: {}
+[23.713939] (-) TimerEvent: {}
+[23.815024] (-) TimerEvent: {}
+[23.894276] (my_urdf_robot) JobEnded: {'identifier': 'my_urdf_robot', 'rc': 0}
+[23.906822] (-) EventReactorShutdown: {}

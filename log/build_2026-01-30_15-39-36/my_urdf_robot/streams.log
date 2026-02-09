@@ -1,0 +1,3 @@
+[16.726s] Invoking command in '/root/ros2_ws/build/my_urdf_robot': PYTHONPATH=/root/ros2_ws/build/my_urdf_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_urdf_robot/build --no-deps symlink_data
+[19.645s] running develop
+[19.846s] interrupted

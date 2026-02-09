@@ -1,0 +1,15 @@
+[14.925s] Invoking command in '/root/ros2_ws/build/my_urdf_robot': PYTHONPATH=/root/ros2_ws/build/my_urdf_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_urdf_robot/build --no-deps symlink_data
+[17.960s] running develop
+[18.987s] running egg_info
+[19.033s] writing my_urdf_robot.egg-info/PKG-INFO
+[19.045s] writing dependency_links to my_urdf_robot.egg-info/dependency_links.txt
+[19.054s] writing requirements to my_urdf_robot.egg-info/requires.txt
+[19.059s] writing top-level names to my_urdf_robot.egg-info/top_level.txt
+[19.824s] reading manifest file 'my_urdf_robot.egg-info/SOURCES.txt'
+[20.364s] writing manifest file 'my_urdf_robot.egg-info/SOURCES.txt'
+[20.455s] running build_ext
+[20.458s] Creating /root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages/my-urdf-robot.egg-link (link to .)
+[20.496s] 
+[20.497s] Installed /root/ros2_ws/build/my_urdf_robot
+[20.501s] running symlink_data
+[21.687s] Invoked command in '/root/ros2_ws/build/my_urdf_robot' returned '0': PYTHONPATH=/root/ros2_ws/build/my_urdf_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_urdf_robot/build --no-deps symlink_data

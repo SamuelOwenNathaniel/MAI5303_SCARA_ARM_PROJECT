@@ -1,0 +1,22 @@
+[6.364s] Invoking command in '/root/ros2_ws/build/my_robot_controller': PYTHONPATH=/root/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_robot_controller/build --no-deps symlink_data
+[8.783s] running develop
+[9.304s] running egg_info
+[9.310s] creating my_robot_controller.egg-info
+[9.347s] writing my_robot_controller.egg-info/PKG-INFO
+[9.376s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[9.393s] writing requirements to my_robot_controller.egg-info/requires.txt
+[9.399s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[9.408s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[9.569s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[9.694s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[9.778s] running build_ext
+[9.782s] Creating /root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages/my-robot-controller.egg-link (link to .)
+[9.820s] 
+[9.822s] Installed /root/ros2_ws/build/my_robot_controller
+[9.827s] running symlink_data
+[9.838s] creating /root/ros2_ws/install/my_robot_controller/share/ament_index
+[9.841s] creating /root/ros2_ws/install/my_robot_controller/share/ament_index/resource_index
+[9.847s] creating /root/ros2_ws/install/my_robot_controller/share/ament_index/resource_index/packages
+[9.875s] symbolically linking /root/ros2_ws/build/my_robot_controller/resource/my_robot_controller -> /root/ros2_ws/install/my_robot_controller/share/ament_index/resource_index/packages
+[9.904s] symbolically linking /root/ros2_ws/build/my_robot_controller/package.xml -> /root/ros2_ws/install/my_robot_controller/share/my_robot_controller
+[10.379s] Invoked command in '/root/ros2_ws/build/my_robot_controller' returned '0': PYTHONPATH=/root/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_robot_controller/build --no-deps symlink_data

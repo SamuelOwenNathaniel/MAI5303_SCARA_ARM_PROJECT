@@ -1,0 +1,19 @@
+[7.612s] Invoking command in '/root/ros2_ws/src/simple_scara_arm': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_scara_arm build --build-base /root/ros2_ws/build/simple_scara_arm/build install --record /root/ros2_ws/build/simple_scara_arm/install.log --single-version-externally-managed install_data
+[12.172s] running egg_info
+[12.240s] writing ../../build/simple_scara_arm/simple_scara_arm.egg-info/PKG-INFO
+[12.261s] writing dependency_links to ../../build/simple_scara_arm/simple_scara_arm.egg-info/dependency_links.txt
+[12.277s] writing requirements to ../../build/simple_scara_arm/simple_scara_arm.egg-info/requires.txt
+[12.283s] writing top-level names to ../../build/simple_scara_arm/simple_scara_arm.egg-info/top_level.txt
+[12.496s] reading manifest file '../../build/simple_scara_arm/simple_scara_arm.egg-info/SOURCES.txt'
+[12.789s] writing manifest file '../../build/simple_scara_arm/simple_scara_arm.egg-info/SOURCES.txt'
+[12.793s] running build
+[12.794s] running build_py
+[12.826s] running install
+[12.857s] running install_lib
+[13.003s] running install_data
+[13.170s] running install_egg_info
+[13.238s] removing '/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple_scara_arm-0.0.0-py3.12.egg-info' (and everything under it)
+[13.302s] Copying ../../build/simple_scara_arm/simple_scara_arm.egg-info to /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple_scara_arm-0.0.0-py3.12.egg-info
+[13.560s] running install_scripts
+[14.238s] writing list of installed files to '/root/ros2_ws/build/simple_scara_arm/install.log'
+[14.263s] Invoked command in '/root/ros2_ws/src/simple_scara_arm' returned '0': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_scara_arm build --build-base /root/ros2_ws/build/simple_scara_arm/build install --record /root/ros2_ws/build/simple_scara_arm/install.log --single-version-externally-managed install_data

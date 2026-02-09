@@ -1,0 +1,34 @@
+[6.598s] Invoking command in '/root/ros2_ws/build/simple_scara_arm': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/simple_scara_arm/build --no-deps symlink_data
+[9.129s] running develop
+[9.816s] running egg_info
+[9.819s] creating simple_scara_arm.egg-info
+[9.855s] writing simple_scara_arm.egg-info/PKG-INFO
+[9.866s] writing dependency_links to simple_scara_arm.egg-info/dependency_links.txt
+[9.870s] writing requirements to simple_scara_arm.egg-info/requires.txt
+[9.872s] writing top-level names to simple_scara_arm.egg-info/top_level.txt
+[9.875s] writing manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[10.158s] reading manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[10.295s] writing manifest file 'simple_scara_arm.egg-info/SOURCES.txt'
+[10.381s] running build_ext
+[10.388s] Creating /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple-scara-arm.egg-link (link to .)
+[10.447s] 
+[10.449s] Installed /root/ros2_ws/build/simple_scara_arm
+[10.457s] running symlink_data
+[10.475s] creating /root/ros2_ws/install/simple_scara_arm/share/ament_index
+[10.479s] creating /root/ros2_ws/install/simple_scara_arm/share/ament_index/resource_index
+[10.483s] creating /root/ros2_ws/install/simple_scara_arm/share/ament_index/resource_index/packages
+[10.516s] symbolically linking /root/ros2_ws/build/simple_scara_arm/resource/simple_scara_arm -> /root/ros2_ws/install/simple_scara_arm/share/ament_index/resource_index/packages
+[10.546s] symbolically linking /root/ros2_ws/build/simple_scara_arm/package.xml -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm
+[10.565s] creating /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/launch
+[10.593s] symbolically linking /root/ros2_ws/build/simple_scara_arm/launch/sim.launch.py -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/launch
+[10.625s] symbolically linking /root/ros2_ws/build/simple_scara_arm/launch/sim_v0.launch.py -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/launch
+[10.643s] creating /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+[10.670s] symbolically linking /root/ros2_ws/build/simple_scara_arm/urdf/myrobot2.urdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+[10.704s] symbolically linking /root/ros2_ws/build/simple_scara_arm/urdf/myrobot2_v0.urdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+[10.722s] creating /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/config
+[10.753s] symbolically linking /root/ros2_ws/build/simple_scara_arm/config/controllers.yaml -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/config
+[10.767s] creating /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+[10.801s] symbolically linking /root/ros2_ws/build/simple_scara_arm/worlds/camera_sensor.sdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+[10.831s] symbolically linking /root/ros2_ws/build/simple_scara_arm/worlds/inspection.world.sdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+[10.863s] symbolically linking /root/ros2_ws/build/simple_scara_arm/worlds/minimal.sdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+[10.898s] Invoked command in '/root/ros2_ws/build/simple_scara_arm' returned '0': PYTHONPATH=/root/ros2_ws/build/simple_scara_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/simple_scara_arm/build --no-deps symlink_data

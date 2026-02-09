@@ -1,0 +1,36 @@
+running develop
+Removing /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple-scara-arm.egg-link (link to .)
+running egg_info
+writing ../../build/simple_scara_arm/simple_scara_arm.egg-info/PKG-INFO
+writing dependency_links to ../../build/simple_scara_arm/simple_scara_arm.egg-info/dependency_links.txt
+writing requirements to ../../build/simple_scara_arm/simple_scara_arm.egg-info/requires.txt
+writing top-level names to ../../build/simple_scara_arm/simple_scara_arm.egg-info/top_level.txt
+reading manifest file '../../build/simple_scara_arm/simple_scara_arm.egg-info/SOURCES.txt'
+writing manifest file '../../build/simple_scara_arm/simple_scara_arm.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/ros2_ws/build/simple_scara_arm/build
+creating /root/ros2_ws/build/simple_scara_arm/build/lib
+creating /root/ros2_ws/build/simple_scara_arm/build/lib/simple_scara_arm
+copying simple_scara_arm/__init__.py -> /root/ros2_ws/build/simple_scara_arm/build/lib/simple_scara_arm
+running install
+running install_lib
+creating /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple_scara_arm
+copying /root/ros2_ws/build/simple_scara_arm/build/lib/simple_scara_arm/__init__.py -> /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple_scara_arm
+byte-compiling /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple_scara_arm/__init__.py to __init__.cpython-312.pyc
+running install_data
+copying resource/simple_scara_arm -> /root/ros2_ws/install/simple_scara_arm/share/ament_index/resource_index/packages
+copying package.xml -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm
+copying launch/sim.launch.py -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/launch
+copying launch/sim_v0.launch.py -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/launch
+copying urdf/myrobot2.urdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+copying urdf/myrobot2_bk.urdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+copying urdf/myrobot2_v0.urdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/urdf
+copying config/controllers.yaml -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/config
+copying worlds/camera_sensor.sdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+copying worlds/inspection.world.sdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+copying worlds/minimal.sdf -> /root/ros2_ws/install/simple_scara_arm/share/simple_scara_arm/worlds
+running install_egg_info
+Copying ../../build/simple_scara_arm/simple_scara_arm.egg-info to /root/ros2_ws/install/simple_scara_arm/lib/python3.12/site-packages/simple_scara_arm-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/root/ros2_ws/build/simple_scara_arm/install.log'

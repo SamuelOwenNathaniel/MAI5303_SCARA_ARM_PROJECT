@@ -1,0 +1,61 @@
+[7.672s] Invoking command in '/root/ros2_ws/build/my_urdf_robot': PYTHONPATH=/root/ros2_ws/build/my_urdf_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_urdf_robot/build --no-deps symlink_data
+[10.327s] running develop
+[11.190s] running egg_info
+[11.191s] creating my_urdf_robot.egg-info
+[11.231s] writing my_urdf_robot.egg-info/PKG-INFO
+[11.245s] writing dependency_links to my_urdf_robot.egg-info/dependency_links.txt
+[11.257s] writing requirements to my_urdf_robot.egg-info/requires.txt
+[11.262s] writing top-level names to my_urdf_robot.egg-info/top_level.txt
+[11.269s] writing manifest file 'my_urdf_robot.egg-info/SOURCES.txt'
+[11.913s] reading manifest file 'my_urdf_robot.egg-info/SOURCES.txt'
+[12.068s] writing manifest file 'my_urdf_robot.egg-info/SOURCES.txt'
+[12.144s] running build_ext
+[12.145s] Creating /root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages/my-urdf-robot.egg-link (link to .)
+[12.198s] 
+[12.201s] Installed /root/ros2_ws/build/my_urdf_robot
+[12.221s] running symlink_data
+[12.236s] creating /root/ros2_ws/install/my_urdf_robot/share/ament_index
+[12.241s] creating /root/ros2_ws/install/my_urdf_robot/share/ament_index/resource_index
+[12.247s] creating /root/ros2_ws/install/my_urdf_robot/share/ament_index/resource_index/packages
+[12.280s] symbolically linking /root/ros2_ws/build/my_urdf_robot/resource/my_urdf_robot -> /root/ros2_ws/install/my_urdf_robot/share/ament_index/resource_index/packages
+[12.306s] symbolically linking /root/ros2_ws/build/my_urdf_robot/package.xml -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot
+[12.314s] creating /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/launch
+[12.330s] symbolically linking /root/ros2_ws/build/my_urdf_robot/launch/display.launch.py -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/launch
+[12.348s] symbolically linking /root/ros2_ws/build/my_urdf_robot/launch/display_custom.launch.py -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/launch
+[12.366s] symbolically linking /root/ros2_ws/build/my_urdf_robot/launch/sim_control.launch.py -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/launch
+[12.408s] symbolically linking /root/ros2_ws/build/my_urdf_robot/launch/sim_control_custom.launch.py -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/launch
+[12.428s] creating /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.461s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/Robotic_Arm_Assembled_V2_3.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.489s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/Robotic_Arm_Assembled_V2_3_bk.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.509s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/Robotic_Arm_Assembled_V2_3_partial.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.531s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/rrbot.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.551s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/rrbot_simple_joint_movement.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.587s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/simple_robot.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.622s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/simple_robot_bk.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.648s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/simple_robot_not working with gazebo.urdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf
+[12.657s] creating /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/config
+[12.685s] symbolically linking /root/ros2_ws/build/my_urdf_robot/config/controllers.yaml -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/config
+[12.718s] symbolically linking /root/ros2_ws/build/my_urdf_robot/config/controllers_bk.yaml -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/config
+[12.732s] creating /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/worlds
+[12.768s] symbolically linking /root/ros2_ws/build/my_urdf_robot/worlds/empty.world.sdf -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/worlds
+[12.788s] creating /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[12.817s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/rack_pinion_claw_ESPCAM_CASE_ESP32CAM_CASE-v1-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[12.851s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/rack_pinion_claw_holder_base_piece-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[12.886s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/rack_pinion_claw_holder_joint_piece-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[12.915s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/rack_pinion_claw_rack-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[12.941s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/rack_pinion_claw_rack2-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[12.964s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/rack_pinion_claw_Spur-Gear-12-teeth-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.005s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_v2_Base_2025_03_05_Base_Bottom-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.039s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Base_Back_Arm_5_12_2024-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.072s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Base_Front_Arm_4_12_2024-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.100s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Base_Top_5_12_2024-v2.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.119s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Back_arm_3_12_2024-v1-1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.137s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Back_arm_3_12_2024-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.158s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Front_arm_3_12_2024-v1-1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.189s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Front_arm_3_12_2024-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.253s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Modular_4_12_2024_back-support-v1-1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.317s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Modular_4_12_2024_back-support-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.383s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Modular_4_12_2024_Joint_base-v1-1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.434s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/Robotic_Arm_V2_Joint_Modular_4_12_2024_Joint_base-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.468s] symbolically linking /root/ros2_ws/build/my_urdf_robot/urdf/meshes/servo_holder-v1.stl -> /root/ros2_ws/install/my_urdf_robot/share/my_urdf_robot/urdf/meshes
+[13.497s] Invoked command in '/root/ros2_ws/build/my_urdf_robot' returned '0': PYTHONPATH=/root/ros2_ws/build/my_urdf_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_urdf_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_urdf_robot/build --no-deps symlink_data
